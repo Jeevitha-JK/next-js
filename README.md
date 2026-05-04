@@ -1,2 +1,2 @@
 # next-js
-My first nextjs project
+My first nextjs project.
